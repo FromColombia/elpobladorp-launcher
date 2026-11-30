@@ -8,5 +8,12 @@
     "numero": "",
     "url": "",
     "notas": ""
-  }
+  },
+  "autorizados": [
+    {
+      "nick": "Sanchez",
+      "rango": "Desarrollador",
+      "equipo": ""
+    }
+  ]
 }
