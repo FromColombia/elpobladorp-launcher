@@ -1,0 +1,20 @@
+{
+  "noticias": [
+    {
+      "titulo": "Titulo prueba",
+      "texto": "texto prueba",
+      "enlace": "",
+      "fecha": "",
+      "etiqueta": "PRUEBA"
+    }
+  ],
+  "mantenimiento": {
+    "activo": false,
+    "mensaje": ""
+  },
+  "version": {
+    "numero": "",
+    "url": "",
+    "notas": ""
+  }
+}
