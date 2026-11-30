@@ -1,13 +1,5 @@
 {
-  "noticias": [
-    {
-      "titulo": "Titulo prueba",
-      "texto": "texto prueba",
-      "enlace": "",
-      "fecha": "",
-      "etiqueta": "PRUEBA"
-    }
-  ],
+  "noticias": [],
   "mantenimiento": {
     "activo": false,
     "mensaje": ""
