@@ -1,8 +1,8 @@
 {
   "noticias": [],
   "mantenimiento": {
-    "activo": false,
-    "mensaje": ""
+    "activo": true,
+    "mensaje": "hilay gay"
   },
   "version": {
     "numero": "2.3.0",
