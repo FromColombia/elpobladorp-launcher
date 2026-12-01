@@ -1,5 +1,13 @@
 {
-  "noticias": [],
+  "noticias": [
+    {
+      "titulo": "Prueba",
+      "texto": "esto es una prueba, hilay gay",
+      "enlace": "",
+      "fecha": "",
+      "etiqueta": "prueba"
+    }
+  ],
   "mantenimiento": {
     "activo": true,
     "mensaje": "hilay gayyyy"
