@@ -1,8 +1,8 @@
 {
   "noticias": [],
   "mantenimiento": {
-    "activo": true,
-    "mensaje": "Mantenimiento"
+    "activo": false,
+    "mensaje": ""
   },
   "version": {
     "numero": "",
