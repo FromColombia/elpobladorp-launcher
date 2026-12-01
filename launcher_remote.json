@@ -5,9 +5,11 @@
     "mensaje": ""
   },
   "version": {
-    "numero": "",
-    "url": "",
-    "notas": ""
+    "numero": "2.3.0",
+    "url": "https://github.com/FromColombia/elpobladorp-launcher/releases/download/v2.3.0/ElPobladoRP-Launcher.exe",
+    "notas": "",
+    "sha256": "AF64973ED6D544FF5006654D63CF4F31866EF4D43A18E4D1CBD97F6B6BD17DD3",
+    "obligatoria": true
   },
   "autorizados": [
     {
