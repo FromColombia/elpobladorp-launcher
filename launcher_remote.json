@@ -5,10 +5,10 @@
     "mensaje": "hilay gay"
   },
   "version": {
-    "numero": "2.3.0",
-    "url": "https://github.com/FromColombia/elpobladorp-launcher/releases/download/v2.3.0/ElPobladoRP-Launcher.exe",
+    "numero": "1.0.0",
+    "url": "https://github.com/FromColombia/elpobladorp-launcher/releases/download/v1.0.0/ElPobladoRP-Launcher.exe",
     "notas": "",
-    "sha256": "AF64973ED6D544FF5006654D63CF4F31866EF4D43A18E4D1CBD97F6B6BD17DD3",
+    "sha256": "2B601020028E11697403ABA32B96E244D26A208FA69D7117B645044951B2B891",
     "obligatoria": true
   },
   "autorizados": [
